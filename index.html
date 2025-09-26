@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LuxCars – Carros de Luxo</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXX');
+  </script>
+</head>
+<body>
+  <div class="top-bar">
+    <span><i class="fa-solid fa-phone"></i> (65) 3058-1627</span>
+    <a href="https://wa.me/5565996771433?text=Olá, tenho interesse em um carro de luxo." target="_blank">
+      <i class="fa-brands fa-whatsapp"></i> WhatsApp
+    </a>
+  </div>
+
+  <header>
+    <div class="logo">Lux<span>Cars</span></div>
+    <nav>
+      <ul>
+        <li><a href="#catalogo">Catálogo</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="banner-ferrari">
+    <div class="slider">
+      <!-- slides aqui (igual ao seu código) -->
+      <div class="slide ativo" style="background-image: url('imgs/ferrari-banner.jpg');">
+        <div class="conteudo-slide">
+          <div class="texto-banner">
+            <h3>OPERAÇÃO <span class="destaque">Luxo+</span></h3>
+            <h1>Ferrari Roma</h1>
+            <p><strong>Bônus de até R$ 100 Mil</strong> no seu usado</p>
+            <p class="subinfo">+ Entrada facilitada • Taxa 0,95% a.m. • Saldo em até 48x</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image: url('imgs/car2.jpg');">
+        <div class="conteudo-slide">
+          <div class="texto-banner">
+            <h3>OPERAÇÃO <span class="destaque">Prestige</span></h3>
+            <h1>Rolls-Royce Cullinan</h1>
+            <p><strong>Condições VIP</strong> para clientes selecionados</p>
+            <p class="subinfo">Blindagem inclusa • Taxa especial • Parcelamento premium</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide" style="background-image: url('imgs/car3.jpg');">
+        <div class="conteudo-slide">
+          <div class="texto-banner">
+            <h3>OPERAÇÃO <span class="destaque">SuperDrive</span></h3>
+            <h1>Lamborghini Huracán</h1>
+            <p><strong>Supervalorização do seu usado</strong> + bônus exclusivo</p>
+            <p class="subinfo">Entrada flexível • Primeira parcela só em 2026 • Até 60x no saldo</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- outros slides... -->
+    </div>
+    <div class="formulario-fixo">
+      <form id="formCotacao" class="form-lateral-novo" action="/contato" method="POST">
+        <h3>Solicite uma Cotação</h3>
+        <input type="text" name="nome" placeholder="Nome" required />
+        <input type="email" name="email" placeholder="E-mail" required />
+        <input type="tel" name="telefone" placeholder="Telefone" required />
+        <input type="text" name="modelo" placeholder="Modelo" required />
+        <input type="text" name="interesse" placeholder="Interesse" />
+        <input type="text" name="contato" placeholder="Como Entramos em Contato" />
+        <textarea name="mensagem" placeholder="Mensagem"></textarea>
+        <button type="submit">Receber Oferta</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Catálogo -->
+ <h2 id="catalogo" class="titulo-centralizado">
+  Catálogo de Luxo</h2>
+  <div class="carrossel">
+
+    <!-- Modelo 1 -->
+    <div class="modelo">
+      <img src="imgs/ferrari-f8.jpg" alt="Ferrari F8 Tributo" />
+      <h3>Ferrari F8 Tributo</h3>
+      <p class="preco">R$ 3.500.000</p>
+      <p>V8 turbo • 720HP • 0-100 km/h em 2.9s</p>
+      <button class="btn-detalhes" data-modal="modal-ferrari-f8">+ Detalhes</button>
+    </div>
+
+    <!-- Modelo 2 -->
+    <div class="modelo">
+      <img src="imgs/lamborghini-aventador.jpg" alt="Lamborghini Aventador" />
+      <h3>Lamborghini Aventador</h3>
+      <p class="preco">R$ 4.200.000</p>
+      <p>V12 aspirado • 770HP • 0-100 km/h em 2.8s</p>
+      <button class="btn-detalhes" data-modal="modal-lambo-aventador">+ Detalhes</button>
+    </div>
+
+    <!-- Modelo 3 -->
+    <div class="modelo">
+      <img src="imgs/aston-martin.jpg" alt="Aston Martin DB11" />
+      <h3>Aston Martin DB11</h3>
+      <p class="preco">R$ 2.400.000</p>
+      <p>V12 biturbo • 630HP • Design clássico</p>
+      <button class="btn-detalhes" data-modal="modal-aston-db11">+ Detalhes</button>
+    </div>
+
+    <!-- Modelo 4 -->
+    <div class="modelo">
+      <img src="imgs/maserati-granturismo.jpg" alt="Maserati GranTurismo" />
+      <h3>Maserati GranTurismo</h3>
+      <p class="preco">R$ 1.600.000</p>
+      <p>V8 aspirado • 460HP • Elegância italiana</p>
+      <button class="btn-detalhes" data-modal="modal-maserati-granturismo">+ Detalhes</button>
+    </div>
+
+    <!-- Modelo 5 -->
+    <div class="modelo">
+      <img src="imgs/bentley-continental.jpg" alt="Bentley Continental GT" />
+      <h3>Bentley Continental GT</h3>
+      <p class="preco">R$ 1.800.000</p>
+      <p>W12 biturbo • 626HP • Luxo refinado</p>
+      <button class="btn-detalhes" data-modal="modal-bentley-continental">+ Detalhes</button>
+    </div>
+
+    <!-- Modelo 6 -->
+    <div class="modelo">
+      <img src="imgs/rolls-royce-phantom.jpg" alt="Rolls-Royce Ghost" />
+      <h3>Rolls-Royce Ghost</h3>
+      <p class="preco">R$ 2.900.000</p>
+      <p>V12 biturbo • 571HP • Conforto supremo</p>
+      <button class="btn-detalhes" data-modal="modal-rolls-ghost">+ Detalhes</button>
+    </div>
+
+    <!-- Modelo 7 -->
+    <div class="modelo">
+      <img src="imgs/porsche.jpg" alt="Porsche 911 Turbo S" />
+      <h3>Porsche 911 Turbo S</h3>
+      <p class="preco">R$ 1.200.000</p>
+      <p>6 cilindros turbo • 650HP • Ícone esportivo</p>
+      <button class="btn-detalhes" data-modal="modal-porsche-911">+ Detalhes</button>
+    </div>
+
+    <!-- Modelo 8 -->
+    <div class="modelo">
+      <img src="imgs/mclaren.jpg" alt="McLaren 720S" />
+      <h3>McLaren 720S</h3>
+      <p class="preco">R$ 3.800.000</p>
+      <p>V8 biturbo • 710HP • Aerodinâmica avançada</p>
+      <button class="btn-detalhes" data-modal="modal-mclaren-720s">+ Detalhes</button>
+    </div>
+
+    <!-- Modelo 9 -->
+    <div class="modelo">
+      <img src="imgs/bugatti.jpg" alt="Bugatti Chiron" />
+      <h3>Bugatti Chiron</h3>
+      <p class="preco">R$ 15.000.000</p>
+      <p>W16 quad-turbo • 1500HP • Velocidade máxima</p>
+      <button class="btn-detalhes" data-modal="modal-bugatti-chiron">+ Detalhes</button>
+    </div>
+
+    <!-- Modelo 10 -->
+    <div class="modelo">
+      <img src="imgs/ford-gt.jpg" alt="Ford GT" />
+      <h3>Ford GT</h3>
+      <p class="preco">R$ 1.900.000</p>
+      <p>V6 biturbo • 660HP • Ícone americano</p>
+      <button class="btn-detalhes" data-modal="modal-ford-gt">+ Detalhes</button>
+    </div>
+
+    <!-- Modelo 11 -->
+    <div class="modelo">
+      <img src="imgs/tesla-model-s.jpg" alt="Tesla Model S Plaid" />
+      <h3>Tesla Model S Plaid</h3>
+      <p class="preco">R$ 1.200.000</p>
+      <p>Tri-motor elétrico • 1020HP • 0–100 km/h em 2.1s</p>
+      <button class="btn-detalhes" data-modal="modal-tesla">+ Detalhes</button>
+    </div>
+
+    <!-- Modelo 12 -->
+    <div class="modelo">
+      <img src="imgs/mercedes-maybach.jpg" alt="Mercedes-Maybach S580" />
+      <h3>Mercedes-Maybach S580</h3>
+      <p class="preco">R$ 1.500.000</p>
+      <p>V8 biturbo • Interior ultra luxuoso • 496HP</p>
+      <button class="btn-detalhes" data-modal="modal-maybach">+ Detalhes</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- Modais -->
+
+<!-- Exemplo Modal Ferrari F8 -->
+<div id="modal-ferrari-f8" class="modal">
+  <div class="modal-content">
+    <span class="close-btn">&times;</span>
+    <h2>Ferrari F8 Tributo</h2>
+    <img src="imgs/ferrari-f8.jpg" alt="Ferrari F8 Tributo" />
+    <p>V8 turbo, 720HP, aceleração 0-100 km/h em 2.9 segundos.</p>
+    <ul>
+      <li>Design aerodinâmico e moderno</li>
+      <li>Interior luxuoso com tecnologia avançada</li>
+      <li>Motor com resposta instantânea</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Modal Lamborghini Aventador -->
+<div id="modal-lambo-aventador" class="modal">
+  <div class="modal-content">
+    <span class="close-btn">&times;</span>
+    <h2>Lamborghini Aventador</h2>
+    <img src="imgs/lamborghini-aventador.jpg" alt="Lamborghini Aventador" />
+    <p>V12 aspirado, 770HP, 0-100 km/h em 2.8 segundos.</p>
+    <ul>
+      <li>Design agressivo e icônico</li>
+      <li>Tração nas quatro rodas</li>
+      <li>Acabamento artesanal</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Modal Aston Martin DB11 -->
+<div id="modal-aston-db11" class="modal">
+  <div class="modal-content">
+    <span class="close-btn">&times;</span>
+    <h2>Aston Martin DB11</h2>
+    <img src="imgs/aston-martin-db11.jpg" alt="Aston Martin DB11" />
+    <p>V12 biturbo, 630HP, design clássico e elegante.</p>
+    <ul>
+      <li>Interior em couro premium</li>
+      <li>Sistema de som Bang & Olufsen</li>
+      <li>Condução suave e potente</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Modal Maserati GranTurismo -->
+<div id="modal-maserati-granturismo" class="modal">
+  <div class="modal-content">
+    <span class="close-btn">&times;</span>
+    <h2>Maserati GranTurismo</h2>
+    <img src="imgs/maserati-granturismo.jpg" alt="Maserati GranTurismo" />
+    <p>V8 aspirado, 460HP, elegância italiana.</p>
+    <ul>
+      <li>Estilo sofisticado</li>
+      <li>Interior confortável</li>
+      <li>Performance equilibrada</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Modal Bentley Continental GT -->
+<div id="modal-bentley-continental" class="modal">
+  <div class="modal-content">
+    <span class="close-btn">&times;</span>
+    <h2>Bentley Continental GT</h2>
+    <img src="imgs/bentley-continental.jpg" alt="Bentley Continental GT" />
+    <p>W12 biturbo, 626HP, luxo refinado.</p>
+    <ul>
+      <li>Acabamento em madeira e couro</li>
+      <li>Sistema de infotainment avançado</li>
+      <li>Condução confortável</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Modal Rolls-Royce Ghost -->
+<div id="modal-rolls-ghost" class="modal">
+  <div class="modal-content">
+    <span class="close-btn">&times;</span>
+    <h2>Rolls-Royce Ghost</h2>
+    <img src="imgs/rolls-royce-ghost.jpg" alt="Rolls-Royce Ghost" />
+    <p>V12 biturbo, 571HP, conforto supremo.</p>
+    <ul>
+      <li>Suspensão ativa</li>
+      <li>Interior silencioso</li>
+      <li>Acabamento artesanal</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Modal Porsche 911 Turbo S -->
+<div id="modal-porsche-911" class="modal">
+  <div class="modal-content">
+    <span class="close-btn">&times;</span>
+    <h2>Porsche 911 Turbo S</h2>
+    <img src="imgs/porsche-911.jpg" alt="Porsche 911 Turbo S" />
+    <p>6 cilindros turbo, 650HP, ícone esportivo.</p>
+    <ul>
+      <li>Dirigibilidade superior</li>
+      <li>Tecnologia de ponta</li>
+      <li>Acabamento de alta qualidade</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Modal McLaren 720S -->
+<div id="modal-mclaren-720s" class="modal">
+  <div class="modal-content">
+    <span class="close-btn">&times;</span>
+    <h2>McLaren 720S</h2>
+    <img src="imgs/mclaren-720s.jpg" alt="McLaren 720S" />
+    <p>V8 biturbo, 710HP, aerodinâmica avançada.</p>
+    <ul>
+      <li>Desempenho excepcional</li>
+      <li>Design futurista</li>
+      <li>Estrutura leve</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Modal Bugatti Chiron -->
+<div id="modal-bugatti-chiron" class="modal">
+  <div class="modal-content">
+    <span class="close-btn">&times;</span>
+    <h2>Bugatti Chiron</h2>
+    <img src="imgs/bugatti-chiron.jpg" alt="Bugatti Chiron" />
+    <p>W16 quad-turbo, 1500HP, velocidade máxima incrível.</p>
+    <ul>
+      <li>Recordista de velocidade</li>
+      <li>Luxo extremo</li>
+      <li>Motor imponente</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Modal Ford GT -->
+<div id="modal-ford-gt" class="modal">
+  <div class="modal-content">
+    <span class="close-btn">&times;</span>
+    <h2>Ford GT</h2>
+    <img src="imgs/ford-gt.jpg" alt="Ford GT" />
+    <p>V6 biturbo, 660HP, ícone americano.</p>
+    <ul>
+      <li>Design aerodinâmico</li>
+      <li>Performance de pista</li>
+      <li>História marcante</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Modal Tesla Model S Plaid -->
+<div id="modal-tesla" class="modal">
+  <div class="modal-content">
+    <span class="close-btn">&times;</span>
+    <h2>Tesla Model S Plaid</h2>
+    <img src="imgs/tesla-model-s.jpg" alt="Tesla Model S Plaid" />
+    <p>Tri-motor elétrico, 1020HP, 0–100 km/h em 2.1s.</p>
+    <ul>
+      <li>Autonomia estendida</li>
+      <li>Tecnologia avançada</li>
+      <li>Performance elétrica</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Modal Mercedes-Maybach S580 -->
+<div id="modal-maybach" class="modal">
+  <div class="modal-content">
+    <span class="close-btn">&times;</span>
+    <h2>Mercedes-Maybach S580</h2>
+    <img src="imgs/mercedes-maybach.jpg" alt="Mercedes-Maybach S580" />
+    <p>V8 biturbo, interior ultra luxuoso, 496HP.</p>
+    <ul>
+      <li>Conforto extremo</li>
+      <li>Acabamento primoroso</li>
+      <li>Tecnologia embarcada</li>
+    </ul>
+  </div>
+</div>
+
+
+    <!-- Contato -->
+<section id="contato" class="contato">
+  <div class="contato-container">
+    <h2>Fale Conosco</h2>
+    <p>Preencha o formulário abaixo e nossa equipe vai te responder rapidinho!</p>
+    <form action="/contato" method="POST">
+      <input type="text" name="nome" placeholder="Seu nome" required>
+      <input type="email" name="email" placeholder="Seu email" required>
+      <input type="tel" name="telefone" placeholder="Telefone" required>
+      <textarea name="mensagem" placeholder="Sua mensagem" required></textarea>
+      <button type="submit">Enviar Mensagem</button>
+    </form>
+  </div>
+</section>
+
+
+
+<!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-info">
+        <h3>LuxCars</h3>
+        <p>Rua Exemplo, 123 - Bairro dos bosques, Cuiabrasa - Mato Grosso</p>
+        <p>Telefone: (65) 3058-1627</p>
+        <p>Email: luxcars@gmail.com.br</p>
+      </div>
+      <div class="footer-redes">
+        <a href="#" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>&copy; 2025 LuxCars. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const slides = document.querySelectorAll('.slide');
+  let indiceAtual = 0;
+
+  function trocarSlide() {
+    slides[indiceAtual].classList.remove('ativo');
+    indiceAtual = (indiceAtual + 1) % slides.length;
+    slides[indiceAtual].classList.add('ativo');
+  }
+
+  setInterval(trocarSlide, 5000); // troca a cada 5s
+});
+</script>
+
+
+
+</body>
+</html>
